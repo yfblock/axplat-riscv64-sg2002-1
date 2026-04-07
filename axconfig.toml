@@ -144,3 +144,6 @@ uart-irq = 0x2c                     # uint
 #     no-1-8-v;
 # };
 sdmmc-paddr = 0x0431_0000           # uint
+
+cvsd-paddr = 0x0431_0000           # uint
+syscon-paddr = 0x0300_0000          # uint

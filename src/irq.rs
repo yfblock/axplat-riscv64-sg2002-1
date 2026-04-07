@@ -42,9 +42,10 @@ static PLIC: SpinNoIrq<Plic> = SpinNoIrq::new(unsafe {
 });
 
 fn this_context() -> usize {
-    let hart_id = this_cpu_id() + 1;
-    // hart 0 missing S-mode
-    hart_id * 2 // supervisor context
+    1
+    // let hart_id = this_cpu_id() + 1;
+    // // hart 0 missing S-mode
+    // hart_id * 2 // supervisor context
 }
 
 pub(super) fn init_percpu() {

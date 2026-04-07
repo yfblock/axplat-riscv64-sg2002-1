@@ -11,6 +11,7 @@ impl InitIf for InitIfImpl {
         axcpu::init::init_trap();
         crate::console::init_early();
         crate::time::init_early();
+        // axplat::percpu::init_primary(0);
     }
 
     /// Initializes the platform at the early stage for secondary cores.
